@@ -251,9 +251,6 @@ footer span{font-size:13px;color:rgba(255,254,248,.4)}
   <div id="fase2" class="fase">
    <h2 class="fd">Fase 2: Criando o seu agente "Chief of Staff"</h2>
    <p class="lead">O agente Chief of Staff (CoS) é o seu braço direito agêntico e estratégico. O objetivo principal dele é multiplicar a sua efetividade e produtividade. Ele foi desenhado para operar e pensar de forma parecida com você. Não é uma IA genérica, e sim uma ferramenta profundamente personalizada, que reflete o seu contexto, o seu estilo de trabalho e as suas crenças.</p>
-   <h3 class="up m fd">Tutorial de conceitos básicos</h3>
-   <div class="vid" id="vidBox"><div class="soon"><svg width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><rect x="2.5" y="6" width="13" height="12" rx="2"/><path d="M15.5 10.5l6-3.5v10l-6-3.5"/></svg><b>Vídeo em breve</b><span>O tutorial de conceitos básicos do Gemini Enterprise ficará disponível aqui.</span></div></div>
-   <p class="vnote" id="vidNote">Assista ao tutorial antes de construir o seu agente.</p>
    <h3 class="cons fd">Construção do seu agente</h3>
    <div class="tl big">
     <div class="st"><div class="wave"></div><div class="num fd">1</div><div class="bd"><p><strong>Passo 1:</strong> acesse o Gemini Enterprise e selecione <strong>+ Novo agente</strong>.</p><div class="img"><img src="https://email-editor-production.s3.amazonaws.com/images/575975/Paso%201%20Chief.png" alt="Passo 1: criar um novo agente no Gemini Enterprise" loading="lazy"></div></div></div>
@@ -327,7 +324,7 @@ footer span{font-size:13px;color:rgba(255,254,248,.4)}
 
 <script>
 var FORM_URL='https://docs.google.com/forms/d/e/1FAIpQLSe5MqED1LuqsvihubQU7Ha4XdULU0N-YURTwCJcrqhjsAOZ-w/formResponse',F_NOME='entry.908441022',F_EMAIL='entry.1113873795',F_ACAO='entry.1225413619',F_ORIGEM='entry.820673435';
-var WP_URL='https://drive.google.com/uc?export=download&id=1PKz2qZbqALsQhM3p_pbgJN8pBYPvxPPR',REC_URL='',VIDEO_URL='';
+var WP_URL='https://drive.google.com/uc?export=download&id=1PKz2qZbqALsQhM3p_pbgJN8pBYPvxPPR',REC_URL='https://drive.google.com/file/d/13INtfvuFmCZqHmVTIAAqqWo-3B2k2LGt/view',REC2_URL='https://drive.google.com/file/d/1YZv5ZYLgntzDTsKDe54ty59wWJhc5kEE/view',VIDEO_URL='';
 var K='ais_pos_user',user=null,origem='direto',$=function(id){return document.getElementById(id)};
 try{user=JSON.parse(localStorage.getItem(K)||'null')}catch(e){}
 (function(){var q=new URLSearchParams(location.search),s=q.get('utm_source'),m=q.get('utm_medium'),c=q.get('utm_content');
@@ -338,8 +335,8 @@ function view(v){['vLogin','vOpt','vGuide'].forEach(function(id){$(id).classList
  var inside=v!=='vLogin';$('hdr').classList.toggle('hide',!inside);$('ftr').classList.toggle('hide',!inside);window.scrollTo(0,0);}
 function enter(){var first=(user.nome||'').trim().split(/\s+/)[0];$('uName').textContent=first;view('vOpt');}
 $('wpBtn').href=WP_URL;
-if(REC_URL){$('recTxt').innerHTML='<b>Gravação do workshop:</b> <a href="'+REC_URL+'" target="_blank" rel="noopener" data-acao="Clique: Gravação">assistir à gravação completa →</a>'}
-if(VIDEO_URL){$('vidBox').innerHTML='<iframe src="'+VIDEO_URL+'" allow="autoplay" allowfullscreen></iframe>';$('vidNote').textContent='Observação: se o vídeo não carregar, abra-o em tela cheia pelo ícone no canto do player.'}
+if(REC_URL){$('recTxt').innerHTML='<b>Gravação do workshop:</b> <a href="'+REC_URL+'" target="_blank" rel="noopener" data-acao="Clique: Gravação Plenária + Sala 1">Plenária + Sala 1 · Google Workspace →</a>'+(REC2_URL?' &nbsp;·&nbsp; <a href="'+REC2_URL+'" target="_blank" rel="noopener" data-acao="Clique: Gravação Sala 2">Sala 2 · Microsoft 365 →</a>':'')}
+if(VIDEO_URL&&$('vidBox')){$('vidBox').innerHTML='<iframe src="'+VIDEO_URL+'" allow="autoplay" allowfullscreen></iframe>';$('vidNote').textContent='Observação: se o vídeo não carregar, abra-o em tela cheia pelo ícone no canto do player.'}
 if(user&&user.email){enter();log('Retorno')}
 $('f').addEventListener('submit',function(e){e.preventDefault();user={nome:$('nome').value.trim(),email:$('email').value.trim().toLowerCase()};
  try{localStorage.setItem(K,JSON.stringify(user))}catch(e){}log('Cadastro');enter();});
