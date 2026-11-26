@@ -128,6 +128,8 @@ footer small a{text-decoration:underline}
  <div class="ok" id="ok">
  <h3>Inscrição confirmada!</h3>
  <p>Obrigado por se inscrever no workshop virtual <b>AI Superpowers: Ative seu segundo cérebro</b>.</p>
+ <p><a class="btn" id="entrarMeet" href="https://meet.google.com/ucs-twxw-efr" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none;margin:6px 0 4px;padding:15px 26px;font-size:16px">Entrar no workshop agora →</a></p>
+ <p style="font-size:14px">Link de acesso: <a href="https://meet.google.com/ucs-twxw-efr" target="_blank" rel="noopener">meet.google.com/ucs-twxw-efr</a></p>
  <div class="when"><b>Quinta-feira, 26/11 · 10h às 11h10 (Brasília)</b><br>Todos entram pelo mesmo link às 10h. Às 10h30, quem usa Google Workspace segue na sala principal (Sala 1) e quem usa Microsoft 365 ou outro recebe no chat o link da Sala 2.</div>
  <p>Enviamos agora um e-mail de confirmação com o link de acesso (confira também a caixa de spam). Se preferir, salve já na sua agenda:</p>
  <div class="cal">
@@ -163,7 +165,7 @@ footer small a{text-decoration:underline}
 
 <script>
 var MEET='https://meet.google.com/ucs-twxw-efr',EV='Workshop AI Superpowers: Ative seu segundo cérebro | Xertica',
-DET='Workshop virtual da Xertica com Gemini Enterprise.\n\nLink de acesso: '+MEET+'\n\n10h00 Abertura\n10h05 Plenária com Gustavo de Paula, Country Manager Brasil\n10h30 Salas simultâneas: Sala 1 · Google Workspace (Arthur Heidari) permanece neste link; Sala 2 · Microsoft 365 ou outro (Leandro Steele) recebe o link no chat\n11h00 Retorno: material do passo a passo e sorteio',
+DET='Workshop virtual da Xertica com Gemini Enterprise.\n\nLink de acesso: '+MEET+'\n\n10h00 Abertura\n10h05 Plenária com Gustavo de Paula, Country Manager Brasil\n10h30 Salas simultâneas: Sala 1 · Google Workspace (Arthur Heidari) permanece neste link; Sala 2 · Microsoft 365 ou outro (Leandro Steele) recebe o link no chat\n11h00 Próximos passos em cada sala: material do passo a passo',
 E=encodeURIComponent;
 document.getElementById('calG').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+E(EV)+'&dates=20261126T130000Z%2F20261126T141000Z&details='+E(DET)+'&location='+E(MEET)+'&ctz=America%2FSao_Paulo';
 document.getElementById('calO').href='https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject='+E(EV)+'&startdt=2026-11-26T13%3A00%3A00Z&enddt=2026-11-26T14%3A10%3A00Z&body='+E(DET.replace(/\n/g,'<br>'))+'&location='+E(MEET);
